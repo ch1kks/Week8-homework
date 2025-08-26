@@ -1,0 +1,121 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: antiquewhite;
+}
+
+/* IMPORTANT */
+.completed {
+  text-decoration: line-through;
+}
+button {
+  margin-left: 5px;
+}
+.output {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(255, 220, 220, 0.1);
+  width: 350px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+#taskInput {
+  width: 70%;
+  padding: 8px;
+  border: 1px solid #91a86c;
+  border-radius: 6px;
+}
+
+#addTaskButton {
+  padding: 9px 14px;
+  margin-left: 5px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#addTaskButton:hover {
+  background: #45a049;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #fafafa;
+  padding: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+li.completed {
+  text-decoration: line-through;
+  color: rgb(127, 255, 102);
+}
+
+button.done {
+  background: #6ddd50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+button.delete {
+  background: #fd6a5f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+
+#taskList li {
+  padding: 8px;
+  margin-bottom: 6px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#taskList li.completed {
+  text-decoration: line-through;
+  color: #5d996f;
+}
+
+#taskList li button {
+  margin-left: 8px;
+}
